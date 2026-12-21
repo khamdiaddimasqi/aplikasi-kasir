@@ -1,0 +1,15 @@
+# Alternatif untuk GitLab CI/CD (opsional, pilih salah satu platform saja)
+image: python:3.12
+
+stages:
+  - test
+
+test_kasir:
+  stage: test
+  before_script:
+    - pip install -r requirements.txt
+  script:
+    - python -m pytest -v
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "push"
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
