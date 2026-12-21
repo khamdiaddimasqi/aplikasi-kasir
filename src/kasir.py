@@ -1,7 +1,7 @@
 """Logika inti Aplikasi Kasir Sederhana."""
 
 BATAS_DISKON = 100_000   # belanja minimal untuk mendapat diskon
-PERSEN_DISKON = 5       # besar diskon dalam persen
+PERSEN_DISKON = 10       # besar diskon dalam persen
 
 
 def hitung_total(harga, jumlah):
